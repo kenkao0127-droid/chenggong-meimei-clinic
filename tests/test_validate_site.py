@@ -36,7 +36,7 @@ class PublicationBoundaryTests(unittest.TestCase):
         )
         links = [
             'https://www.cm166.com.tw/', 'https://www.cm166.com.tw/', 'https://www.cm166.com.tw/', 'https://kenkao0127-droid.github.io/dr-kao-personal-website/',
-            'https://lin.ee/Q2s1RMM', 'https://maps.app.goo.gl/L5pGWgFMGXgheZHG8',
+            'https://lin.ee/tshBxlR', 'https://maps.app.goo.gl/L5pGWgFMGXgheZHG8',
             'tel:+8866' + '2215289',
         ]
         self.html = '<link rel="stylesheet" href="assets/site.css">'

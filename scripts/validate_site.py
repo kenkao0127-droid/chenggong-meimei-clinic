@@ -95,7 +95,7 @@ def validate():
         publication_source(asset)
     expected = {
         CLINIC_SITE, PERSONAL_SITE,
-        'https://lin.ee/Q2s1RMM', 'https://maps.app.goo.gl/L5pGWgFMGXgheZHG8',
+        'https://lin.ee/tshBxlR', 'https://maps.app.goo.gl/L5pGWgFMGXgheZHG8',
         'tel:+8866' + '2215289',
     }
     require(expected.issubset({a['href'] for a in p.anchors}), 'Missing required clinic links')
